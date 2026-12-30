@@ -37,14 +37,14 @@ macOS is not tested. It should work the same way, but has not been checked yet.
 
 ## Run the source
 
-From the folder that contains the script:
+From the folder that contains the script. The install step is needed only once:
 
 ```bash
 bun install ssh2
 bun acadrc-0176.js
 ```
 
-Optional native window (Windows only):
+Optional native window (Windows only). The install step is needed only once:
 
 ```bash
 bun install webview-bun
