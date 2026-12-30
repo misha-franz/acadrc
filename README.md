@@ -18,11 +18,17 @@ A single-file [Bun](https://bun.sh) app that connects to an AudioCodes Android d
 3. Put `bun.exe` and `acadrc-0176s.js` in the same folder.
 4. Drag `acadrc-0176s.js` onto `bun.exe`.
 
-### Advanced: install Bun and follow the macOS and Linux steps below.
+### Advanced: 
+
+Install Bun and follow the macOS / Linux steps below.
 
 ## macOS, Linux
 
-...
+Install [Bun](https://github.com/oven-sh/bun/releases/latest), then from the folder that contains the script:
+
+```bash
+bun acadrc-0176s.js
+```
 
 ## Requirements
 
@@ -36,3 +42,5 @@ From the folder that contains the script:
 ```bash
 bun install ssh2
 bun acadrc-0176.js
+```
+
