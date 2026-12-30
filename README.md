@@ -51,5 +51,7 @@ bun acadrc-0176.js --webview
 bun acadrc-0176.js --browser --port=9876
 ```
 
-```
+## License
+BSD-3-Clause. See LICENSE.
 
+Bundled copies include [ssh2](https://github.com/mscdex/ssh2), which is MIT. See THIRD_PARTY.md.
