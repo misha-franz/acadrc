@@ -11,16 +11,16 @@ A single-file [Bun](https://bun.sh) app that connects to an AudioCodes Android d
 
 ## Windows
 
-Simplest:
+### Simplest:
 
 1. Download [bun-windows-x64.zip](https://github.com/oven-sh/bun/releases/latest/download/bun-windows-x64.zip) and unzip it. You will get `bun.exe`.
 2. Download `acadrc-0176s.js`.
 3. Put `bun.exe` and `acadrc-0176s.js` in the same folder.
 4. Drag `acadrc-0176s.js` onto `bun.exe`.
 
-Advanced: see below
+### Advanced: install Bun and follow the macOS and Linux steps below.
 
-## MacOS, Linux
+## macOS, Linux
 
 ...
 
