@@ -32,6 +32,8 @@ Install [Bun](https://github.com/oven-sh/bun/releases/latest), then from the fol
 ```bash
 bun acadrc-0176s.js
 ```
+On Linux, add --browser if the window does not open.macOS is not tested.
+It should work the same way, but no one has checked it yet.
 
 ## Run the source
 
