@@ -43,3 +43,13 @@ bun install ssh2
 bun acadrc-0176.js
 ```
 
+## Options:
+
+```bash
+bun acadrc-0176.js --browser
+bun acadrc-0176.js --webview
+bun acadrc-0176.js --browser --port=9876
+```
+
+```
+
