@@ -1,6 +1,4 @@
-# acadrc
-
-AudioCodes Android Devices Remote Control
+# AudioCodes Android Devices Remote Control
 
 A single-file [Bun](https://bun.sh) app that connects to an AudioCodes Android device over SSH and provides a local UI: live screen, screenshots, remote commands, and `param_tool` completion.
 
