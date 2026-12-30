@@ -49,9 +49,9 @@ bun acadrc-0176.js --browser
 bun acadrc-0176.js --webview
 bun acadrc-0176.js --browser --port=9876
 ```
---browser opens the UI in your browser.
---webview uses a native window. Windows only, and only if webview-bun is installed. Otherwise the app uses the browser.
---port= sets the local UI port. Default is 8765.
+- --browser opens the UI in your browser.
+- --webview uses a native window. Windows only, and only if webview-bun is installed. Otherwise the app uses the browser.
+- --port= sets the local UI port. Default is 8765.
 
 ## License
 BSD-3-Clause. See LICENSE.
