@@ -2,23 +2,29 @@
 
 AudioCodes Android Devices Remote Control
 
-A single-file [Bun](https://bun.sh) app that connects to an Android device over SSH and provides a local UI: live screen, screenshots, remote commands, and `param_tool` completion.
+A single-file [Bun](https://bun.sh) app that connects to an AudioCodes Android device over SSH and provides a local UI: live screen, screenshots, remote commands, and `param_tool` completion.
 
 ## Files
 
 | File | What it is |
 | --- | --- |
-| `acadrc-0176.js` | Source. Needs `ssh2` installed next to it. |
+| `acadrc-0176.js` | Source. Needs `ssh2` installed. |
 | `acadrc-0176s.js` | Same app with `ssh2` bundled in. |
 
 ## Windows
 
-No terminal needed.
+Simplest:
 
 1. Download [bun-windows-x64.zip](https://github.com/oven-sh/bun/releases/latest/download/bun-windows-x64.zip) and unzip it. You will get `bun.exe`.
 2. Download `acadrc-0176s.js`.
 3. Put `bun.exe` and `acadrc-0176s.js` in the same folder.
 4. Drag `acadrc-0176s.js` onto `bun.exe`.
+
+Advanced: see below
+
+## MacOS, Linux
+
+...
 
 ## Requirements
 
