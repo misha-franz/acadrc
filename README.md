@@ -4,10 +4,8 @@ A single-file [Bun](https://bun.sh) app that connects to an AudioCodes Android d
 
 ## Files
 
-| File | What it is |
-| --- | --- |
 | `acadrc-0176.js` | Source. Needs `ssh2` installed. |
-| `acadrc-0176s.js` | Same app with `ssh2` bundled in. |
+| `acadrc-0176s.js` | Same as above, with `ssh2` bundled in. |
 
 ## Windows
 
